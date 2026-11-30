@@ -6,12 +6,27 @@
     <title>Table 03</title>
 </head>
 <body>
-    <table border="5">
+    <table border="5" cellpadding="10px" >
         <thead>
             <tr>
-                <th colspan="3">Day</th>
-                <th>seminar</th>
-                
+                <th rowspan="3">Day</th>
+                <th colspan="6">seminar</th>
+        
+            </tr>
+            <tr>
+                <th colspan="2">Schedule</th>
+                <th rowspan="2" colspan="2">Topic</th>
+            </tr>
+            <tr>
+                <th>Begin</th>
+                <th>end</th>
+            </tr>
+            <tr>
+                <td rowspan="2">Monday</td>
+                <td rowspan="2">8:00 a.m</td>
+                <td rowspan="2">5.00 p.m</td>
+                <td colspan="2">Introduction to XML</td>
+                <td colspan="2">validity DTD and Relax NG</td>
             </tr>
         </thead>
     </table>
